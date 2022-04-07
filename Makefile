@@ -32,9 +32,6 @@ DIST =	${SRC} COPYING Makefile README
 
 all: ${BIN}
 
-test: all
-	prove -p
-
 clean:
 	rm -f ${BIN} ${P}-${V}.tgz
 
