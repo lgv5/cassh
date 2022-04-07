@@ -24,7 +24,7 @@ V =	0
 PREFIX =	/usr/local
 MANPREFIX =	${PREFIX}/man
 
-BIN =	cassh
+BIN =	cassh cassh-keyfile
 MAN1 =	${BIN:=.1}
 SRC =	${BIN:=.sh} ${MAN1}
 
