@@ -27,7 +27,7 @@ fi
 cassh_command=$2
 needs_agent=false
 case $cassh_command in
-issue)
+issue|revoke)
 	needs_agent=true
 	;;
 esac
