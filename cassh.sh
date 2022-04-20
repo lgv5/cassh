@@ -238,7 +238,7 @@ main_revoke()
 set -u
 
 PATH_CA_PUB=./ca.pub
-PATH_CA_SERIAL=./serial.txt
+PATH_CA_SERIAL=./ca_serial.txt
 PATH_KRL=./krl
 PATH_KRL_SERIAL=./krl_serial.txt
 PATH_PUBKEYS_DIR=./pubkeys
