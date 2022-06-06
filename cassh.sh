@@ -19,6 +19,7 @@ Usage:
 	    [-V validity_interval]
 	${0##*/} mkfile authorized_keys [options ...]
 	${0##*/} mkfile known_hosts [hostnames ...]
+	${0##*/} revoke [-qv] file ...
 EOF
 	exit 1
 }
