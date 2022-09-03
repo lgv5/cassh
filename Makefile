@@ -19,7 +19,7 @@
 	chmod a+x $@
 
 P =	cassh
-V =	1
+V =	2
 
 PREFIX =	/usr/local
 MANPREFIX =	${PREFIX}/man
