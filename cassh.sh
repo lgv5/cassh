@@ -144,7 +144,7 @@ main_issue()
 		ca_comment=$(get_ca_sk_comment_from_pk "$PATH_CA_PUB")
 		: ${ca_comment:=cassh}
 
-		while read -r pk; do
+		while IFS= read -r pk; do
 			pkname=${pk%.pub}
 			pkname=${pkname#$PATH_PUBKEYS_DIR/}
 
